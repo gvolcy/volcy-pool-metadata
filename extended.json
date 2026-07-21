@@ -1,7 +1,7 @@
 {
   "info": {
-    "url_png_icon_64x64": "https://bit.ly/3H6lqGB",
-    "url_png_logo": "https://bit.ly/47sA85r",
+    "url_png_icon_64x64": "https://raw.githubusercontent.com/gvolcy/volcy-pool-metadata/main/icon.png",
+    "url_png_logo": "https://raw.githubusercontent.com/gvolcy/volcy-pool-metadata/main/logo.png",
     "location": "Global Multi-Chain Infrastructure",
     "social": {
       "twitter_handle": "gvolcy",
@@ -30,7 +30,7 @@
     "owner": "ed25519_pk1w30svwtq083dxvtk8ypz29jyer6h9jyrsajtwqr62shcaj55x5uqpyn8tk",
     "witness": "ed25519_sig1gcu3jecqvedykymnuqhtvznsegmsxve5x9zzxcrlk5m0j5x8mvwz3hu893t8wnq433usurqx02spp0u42xwt030mrp5sykv6ms6hxpc34j32c"
   },
-  "serial": 2026051502,
+  "serial": 2026072101,
   "pool": {
     "id": "e3f8a83cefed03fe4ebdc4f50f3cdd880a7c2fd0b2ce7ff9da9cdce2",
     "country": "CAN",
@@ -43,8 +43,8 @@
       "github": "gvolcy"
     },
     "media_assets": {
-      "icon_png_64x64": "https://bit.ly/3H6lqGB",
-      "logo_png": "https://bit.ly/47sA85r"
+      "icon_png_64x64": "https://raw.githubusercontent.com/gvolcy/volcy-pool-metadata/main/icon.png",
+      "logo_png": "https://raw.githubusercontent.com/gvolcy/volcy-pool-metadata/main/logo.png"
     },
     "itn": {
       "owner": "ed25519_pk1w30svwtq083dxvtk8ypz29jyer6h9jyrsajtwqr62shcaj55x5uqpyn8tk",
