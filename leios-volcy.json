@@ -1,0 +1,7 @@
+{
+  "name": "VOLCY Musashi (Leios)",
+  "description": "VOLCY stake pool on Musashi Dojo (Ouroboros Leios testnet, magic 164). Operated by VOLCY SPO.",
+  "ticker": "VOLCY",
+  "homepage": "https://www.volcyada.com/",
+  "extended": "https://raw.githubusercontent.com/gvolcy/volcy-pool-metadata/main/extended.json"
+}
